@@ -1,3 +1,9 @@
+> **Moved:** This addon now lives in the monorepo
+> [SkyesWoWAddons](https://github.com/timtong1982/SkyesWoWAddons)
+> ("Skye's WoW Addons"), with English as the base language and Chinese
+> support in the `SkyesWoWAddons_zhCN` language-pack addon.
+> This repository is kept for history and will not be updated.
+
 # Tank Aggro Display
 
 World of Warcraft: Forever addon (Interface 16001). For tanks: shows on
